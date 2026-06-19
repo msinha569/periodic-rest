@@ -1,0 +1,6 @@
+{
+  "name": "Periodic Vibrator",
+  "description": "Vibrates for 3 seconds every 30 minutes all day long. Supports custom intervals and tactile history logs.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
